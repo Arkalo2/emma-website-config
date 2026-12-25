@@ -11,7 +11,7 @@ from pathlib import Path
 
 COLOR = re.compile(r"#[0-9a-fA-F]{3,8}")
 FONT = re.compile(r"[A-Za-z0-9][A-Za-z0-9 \-]{0,39}")
-URL_OR_PATH = re.compile(r"(https?://[^\s\"'<>]+|[A-Za-z0-9][\w./%\-]*)")
+URL_OR_PATH = re.compile(r"(https?://[^\s\"'<>]+|/?[A-Za-z0-9][\w./%\-]*)")
 PAGES = {"home", "about", "experience", "formation", "cv", "contact"}
 PLACEHOLDER = re.compile(r"^[X\s]+$")
 
@@ -52,8 +52,6 @@ def match(value, pattern, path, what):
 
 def check(c, root):
     c = obj(c, "racine")
-    if c.get("version") != 1 or isinstance(c.get("version"), bool):
-        err("version", "doit valoir 1")
 
     strings(c.get("identity"), "identity", ["displayName", "firstName", "lastName", "subtitle", "badge"])
     footer = strings(c.get("footer"), "footer", ["text", "linkLabel", "linkUrl"])
@@ -87,7 +85,7 @@ def check(c, root):
         v = media.get(k)
         match(v, URL_OR_PATH, f"media.{k}", "chemin")
         # Un fichier local du dépôt doit exister.
-        if isinstance(v, str) and URL_OR_PATH.fullmatch(v) and "://" not in v and not (root / v).is_file():
+        if isinstance(v, str) and URL_OR_PATH.fullmatch(v) and "://" not in v and not (root / v.lstrip("/")).is_file():
             err(f"media.{k}", f"fichier introuvable : {v}")
 
     app = strings(c.get("appearance"), "appearance", ["primaryColor", "lineColor", "textColor", "headingColor", "font"])

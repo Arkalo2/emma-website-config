@@ -1,4 +1,4 @@
-# Configuration Pages CMS du contenu du site.
+# Configuration Pages CMS pour le site d'Emma Lakraa.
 # Le nom `.pages.yml` est imposé par Pages CMS.
 # Documentation : https://pagescms.org/docs/configuration/
 
@@ -32,7 +32,7 @@ content:
           - name: subtitle
             label: Sous-titre sous le nom
             type: string
-            description: « Designer UX » par exemple.
+            description: « Ergonome Facteurs Humains » par exemple.
           - name: badge
             label: Titre court (badge)
             type: string

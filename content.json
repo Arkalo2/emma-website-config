@@ -1,171 +1,134 @@
 {
   "identity": {
-    "displayName": "Oumel le prout",
-    "firstName": "Camille",
-    "lastName": "PROUTE",
-    "subtitle": "Designer d'expérience utilisateur",
-    "badge": "Designer UX"
+    "displayName": "Emma Lakraa",
+    "firstName": "Emma",
+    "lastName": "LAKRAA",
+    "subtitle": "Ergonome Facteurs Humains",
+    "badge": "Ergonome FH/IHM"
   },
   "footer": {
-    "text": "© 2025 Camille Exemple. Site de démonstration.",
-    "linkLabel": "Pages CMS",
-    "linkUrl": "https://pagescms.org/"
+    "text": "© 2035 par Natalie Huet. Créé avec",
+    "linkLabel": "Wix.com",
+    "linkUrl": "https://fr.wix.com/"
   },
   "home": {
-    "pageTitle": "Camille EXEMPLE | Designer UX",
+    "pageTitle": "Emma LAKRAA | Ergonome",
     "greeting": "Bonjour,",
     "intro": "Moi c'est",
-    "text": "Titulaire d'un Master en design d'interaction, je m'intéresse à la conception de produits numériques simples, accessibles et agréables à utiliser."
+    "text": "Diplômée d'un Master en Psychologie du Travail et Ergonomie, je m'intéresse plus particulièrement aux processus de conception liés à l'ergonomie IHM, physique et aux Facteurs Humains (FH)."
   },
   "about": {
-    "pageTitle": "À propos | Camille Exemple",
-    "greeting": "HELLO,",
+    "pageTitle": "À propos | Emma Lakraa",
+    "greeting": "HALLO,",
     "intro": "Moi c'est",
-    "text": "Durant mon temps libre, je fais de la **musique**, je joue du **piano** et de la **flûte**.\n\nJe suis aussi passionné·e de **photographie** et de **randonnée**.\n\nJe suis plutôt créatif·ve. C'est pour ça que le **design** me plaît : j'aime **créer quelque chose de nouveau, adapté à chacun·e.**"
+    "text": "Durant mon temps libre, je fais beaucoup de **musique**, je joue de la **guitare**, du **ukulélé**, de la **batterie** et aussi du **cajon**.\n\nJe suis aussi passionnée par la **photographie**. Aujourd’hui, je suis en mesure de réaliser des **shooting photos** à des modèles. Je suis passionnée par l’art qu’il soit musical ou visuel.\n\nJe suis plutôt créative. C’est pour ça que le **design** me plaît. Ce que j’aime dans le design c’est de pouvoir **créer quelque chose de nouveau adapté à chacun·e.**"
   },
   "experiences": {
-    "pageTitle": "Expérience | Camille Exemple",
-    "title": "Expérience professionnelle",
+    "pageTitle": "Expérience | Emma Lakraa",
+    "title": "Expérience professionelle",
     "items": [
       {
-        "position": "Designer UX",
-        "company": "Entreprise Exemple",
-        "place": "Ville Exemple, France",
-        "start": "Janv. 2024",
+        "position": "Ingénieur consultant",
+        "company": "Human Design Group",
+        "place": "Versailles, Île-de-France, France",
+        "start": "Nov. 2023",
         "end": "à présent",
-        "description": "Conception d'interfaces pour des **applications web** :\n\n- Ateliers de co-conception avec les utilisateurs\n- Tests utilisateurs et analyse des résultats\n- Création de maquettes et de prototypes\n- Rédaction de guides de bonnes pratiques"
+        "description": "Accompagnement à la prise en compte de l'ergonomie dans les phases de **conception** :\n\n- Interventions sur les futurs cockpits de **véhicules Stellantis** (commodos, volant & IHM) - analyse des concepts et des besoins (focus group, tests utilisateurs, tests experts, analyses\n- Conception & Recherche UX de **systèmes complexes** (Médecine nucléaire, BTP)\n- Interventions dans le **secteur du rail** (RATP : PML, PCC) avec un architecte\n- Intervention sur les **sièges business Airbus** (Évaluation & recueil de données auprès d'utilisateurs représentatifs)\n- Intervention pour la **mise en conformité de dispositifs médicaux** (protocole test, relectures réglementaires selon 62366-1 et 14971)\n- Participation aux **activités commerciales** (9001 qualité)"
       },
       {
-        "position": "Designer UX Junior (Stage)",
-        "company": "Société Démo",
-        "place": "Ville Démo, France",
+        "position": "Ergonome Junior (Stage)",
+        "company": "UseConcept",
+        "place": "Loos, Haut-de-France, France",
         "start": "Mars 2023",
-        "end": "Août 2023",
-        "description": "Participation à l'amélioration d'une **application mobile** :\n\n- Entretiens avec les utilisateurs\n- Évaluation heuristique\n- Maquettage d'interface"
+        "end": "Sept. 2023",
+        "description": "Accompagnement dans la prise en charge de l’ergonomie dans les phases de conception et d’amélioration de produits des **dispositifs médicaux** et de l'**informatique médicale** (62366-1 & 14971) :\n\n- Rédaction de protocoles d'analyse de l'activité (en lien avec les normes CE en vigueur) en Anglais\n- Création de grilles d'entretien et d'observation\n- Passation de tests utilisateurs\n- Rédaction de synthèse des résultats en anglais\n- Maquettage d'interface web (Figma & Axure) - Évaluation Heuristique"
       },
       {
-        "position": "Assistant·e de recherche (Stage)",
-        "company": "Laboratoire Exemple",
-        "place": "Ville Exemple, France",
-        "start": "Févr. 2022",
-        "end": "Mai 2022",
-        "description": "Participation à un projet de recherche sur l'**utilisabilité** de services en ligne :\n\n- Passations de tests\n- Entretiens\n- Analyse statistique des résultats"
+        "position": "Ergonome Junior (Stage)",
+        "company": "CIC-IT",
+        "place": "Lille, Haut-de-France, France",
+        "start": "Dec. 2021",
+        "end": "Mars 2022",
+        "description": "Participation à un projet de recherche sur la comparaison de **systèmes d'alerte médicamenteuse (SADM)** :\n\n- Passations de test\n- Entretiens\n- Analyse des résultats (statistiques)\n\nParticipation à des projets en ergonomie de conception\n\n- Tests utilisateurs\n- Maquettage\n- Focus group\n- Benchmarking"
+      },
+      {
+        "position": "Ergonome Junior (Stage)",
+        "company": "CONCILIO Ergonomie",
+        "place": "Amiens, Haut-de-France, France",
+        "start": "Fev. 2021",
+        "end": "Mai 2021",
+        "description": "Stage auprès d'ergonomes où j'ai assisté à diverses missions :\n\n- Réunion de plan de prévention des **TMS**\n- Groupes de travail au sein d'une entreprise\n- Réunion pour l'organisation d'un chantier\n\n-etc."
       }
     ]
   },
   "formations": {
-    "pageTitle": "Formation | Camille Exemple",
+    "pageTitle": "Formation | Emma Lakraa",
     "title": "Formation",
     "items": [
       {
-        "school": "Université Exemple",
-        "degree": "Master de Design d'interaction",
+        "school": "Université de Lille",
+        "degree": "Master de Psychologie du travail et Ergonomie",
         "start": "Sept. 2021",
         "end": "Juil. 2023",
-        "place": "Ville Exemple, France",
-        "description": "Parcours Conception d'interfaces :\n\n- Mémoire de première année : étude sur l'**accessibilité** des sites web.\n- Mémoire de deuxième année : analyse des méthodes de **tests utilisateurs**"
+        "place": "Villeneuve d'ascq, Haut-de-France, France",
+        "description": "Parcours Psychologie du travail et ergonomie, option Intervention et Conduite de projets en Ergonomie (PTE-ICE) :\n\n- Mémoire de première année : Étude sur le développement des **troubles musculosquelettiques (TMS)** et la **relation de service** chez les **barmans et barmaids**.\n- Mémoire de deuxième année : Analyse des stratégies employées par les **intervieweurs** lors de la conduite de **tests utilisateurs**"
       },
       {
-        "school": "Université Exemple",
+        "school": "Université de Lille",
         "degree": "Licence de Psychologie",
-        "start": "Sept. 2018",
-        "end": "Juin 2021",
-        "place": "Ville Exemple, France",
-        "description": "- Troisième année avec une **spécialité** en psychologie cognitive\n- Poursuite du cursus en Master"
+        "start": "Setp. 2018",
+        "end": "Juin. 2021",
+        "place": "Villeneuve d'ascq, Haut-de-France, France",
+        "description": "- Troisième année de Licence de **Psychologie** avec en **spécialité** : **Ergonomie et analyse des situations de travail et Psychologie du Travail et des organisations**\n- Poursuite du cursus en Master d'Ergonomie mention Psychologie"
       },
       {
-        "school": "Lycée Exemple",
-        "degree": "Baccalauréat scientifique",
-        "start": "Sept. 2015",
-        "end": "Juil. 2018",
-        "place": "Ville Exemple, France",
-        "description": "Niveau : Mention Bien\n\n- Option informatique\n- Création d'un quiz (HTML, CSS et JavaScript)"
+        "school": "Lycée Albert Châtelet",
+        "degree": "Baccalauréat, Scientifique (SVT)",
+        "start": "Sept. 2017",
+        "end": "Juillet 2018",
+        "place": "Académie de Lille, Pas de Calais",
+        "description": "Niveau : Mention TB\n\n- Spécialité Informatique et Sciences du Numérique (ISN)\n- Codage d'un Quizz (HTML, CSS et Javascript)"
       }
     ]
   },
   "skills": {
-    "knowHow": [
-      "Recueil de données",
-      "Entretiens",
-      "Évaluation experte",
-      "Observation",
-      "Ateliers de co-conception",
-      "Tests utilisateurs",
-      "Statistiques"
-    ],
-    "softSkills": [
-      "Autonome",
-      "Force de proposition",
-      "Dynamique",
-      "Rigoureux·se"
-    ],
-    "it": [
-      "Figma",
-      "Axure",
-      "Sketch",
-      "Photoshop",
-      "Lightroom"
-    ],
-    "languages": [
-      "Anglais [B1; B2]",
-      "Français : langue maternelle"
-    ]
+    "knowHow": ["CCU", "Recueil de données", "Entretiens", "Évaluation experte", "observations", "Groupe de travail", "Tests utilisateurs/Guérillas", "Statistiques"],
+    "softSkills": ["Autonome", "Force de proposition", "Dynamique", "Rigoureuse"],
+    "it": ["ActoGraph", "Figma", "Axure", "Adobe XD", "Sketchup", "VSDC", "Photoshop", "Lightroom Classic"],
+    "languages": ["Anglais [B1; B2]", "Français : Langue Maternelle"]
   },
-  "interests": "**Musique** : piano, flûte\n\n**Sports** : natation et course\n\nPassionné·e de photographie et de voyages",
+  "interests": "**Musique** : guitare, batterie, ukulélé, cajon\n\n**Sports** : musculation et course\n\nPassionnée d’automobile et de photographie",
   "contact": {
-    "pageTitle": "Contact | Camille Exemple",
+    "pageTitle": "Contact | Emma Lakraa",
     "title": "Contact",
     "intro": "Vous avez une question ? N'hésitez pas à me contacter. Je vous répondrai dans les meilleurs délais.",
     "phone": "XX XX XX XX XX",
-    "address": "Ville Exemple",
-    "email": "camille.exemple@example.com",
-    "linkedin": "Camille Exemple",
-    "licenseLabel": "Permis B",
+    "address": "Paris",
+    "email": "XXXXXXXXXXXXX",
+    "linkedin": "Lakraa Emma",
+    "licenseLabel": "Permis B/B1/A2",
     "licenseValue": "Véhicule personnel"
   },
   "cv": {
-    "pageTitle": "CV | Camille Exemple",
-    "about": "Titulaire d'un Master en design d'interaction, j'ai acquis une expérience dans la conception et l'évaluation de l'expérience utilisateur, afin d'assurer l'adéquation entre les besoins des utilisateurs et les solutions proposées.",
+    "pageTitle": "CV | Emma Lakraa",
+    "about": "Diplômée d’un Master en Psychologie et Ergonomie, j'ai acquis une expérience significative dans la conception et l’évaluation de l’expérience utilisateur assurant l’adéquation entre les besoins utilisateurs et les solutions proposées.",
     "formations": [
-      {
-        "date": "2021 à 2023",
-        "title": "Master Design d'interaction",
-        "detail": "Parcours Conception d'interfaces"
-      },
-      {
-        "date": "2018 à 2021",
-        "title": "Licence Psychologie",
-        "detail": "*Université Exemple*"
-      },
-      {
-        "date": "Juil. 2018",
-        "title": "Baccalauréat scientifique",
-        "detail": "Mention Bien"
-      }
+      { "date": "2021 à 2023", "title": "Master Psychologie du travail et Ergonomie", "detail": "Option Intervention et Conduite de projets en Ergonomie" },
+      { "date": "2018 à 2021", "title": "Licence Psychologie", "detail": "*Université de Lille*" },
+      { "date": "Août 2018", "title": "BAFA et Assistante sanitaire", "detail": "Obtention du PSC1 *(avec 5 ans d’animation)*" },
+      { "date": "Juil. 2018", "title": "Baccalauréat scientifique", "detail": "Mention TB" }
     ],
     "experiences": [
-      {
-        "date": "Janv. 2024 - …",
-        "title": "Designer UX | Entreprise Exemple",
-        "description": "Conception d'interfaces pour des applications web :\n\n- Ateliers de co-conception\n- Tests utilisateurs\n- Maquettes et prototypes"
-      },
-      {
-        "date": "Mars à août 2023",
-        "title": "Stage UX | Société Démo",
-        "description": "Amélioration d'une application mobile : entretiens utilisateurs, évaluation heuristique, maquettage d'interface"
-      },
-      {
-        "date": "Févr. à mai 2022",
-        "title": "Stage recherche | Laboratoire Exemple",
-        "description": "Participation à un projet de recherche sur l'utilisabilité *(passations, entretiens, statistiques)*"
-      }
+      { "date": "Nov. 2023 - …", "title": "Ingénieur FH | Human Design Group", "description": "Accompagnement à la prise en compte de l'ergonomie dans les phases de conception :\n\n- Interventions sur les futurs cockpits de véhicules Stellantis - analyse des concepts et des besoins\n- Activités commerciales (ISO 9001)\n- Conception & Recherche UX de systèmes complexes (Médecine nucléaire, BTP)\n- Interventions dans le secteur du rail" },
+      { "date": "Mars à sept. 2023", "title": "Stage ergonomie | UseConcept", "description": "Accompagnement dans la prise en charge de l’ergonomie dans les phases de conception et d’amélioration de produits des dispositifs médicaux et de l'informatique médicale : protocoles d'analyse de l'activité, grilles d'entretien et d'observation, tests utilisateurs, synthèses des résultats, Maquettage d'interface web" },
+      { "date": "Déc. à Avril 2022", "title": "Stage ergonomie | CIC-IT", "description": "Participation à un projet de recherche en ergonomie sur les systèmes d'aide à la décision médicale (SADM) *(réalisation de passations, focus group, entretiens, statistiques, benchmarking, ..)*" }
     ]
   },
   "media": {
-    "homeImage": "/medias/home.png",
+    "homeImage": "/medias/emma.png",
     "aboutImage": "/medias/about.jpg",
     "photo": "/medias/about.jpg",
-    "cv": "/medias/cv-demo.pdf"
+    "cv": "/medias/cv-emma-lakraa.pdf"
   },
   "appearance": {
     "primaryColor": "#4e5fff",
@@ -175,35 +138,11 @@
     "font": "Montserrat"
   },
   "menu": [
-    {
-      "page": "home",
-      "label": "Accueil",
-      "visible": true
-    },
-    {
-      "page": "about",
-      "label": "À propos",
-      "visible": true
-    },
-    {
-      "page": "experience",
-      "label": "Expérience",
-      "visible": true
-    },
-    {
-      "page": "formation",
-      "label": "Formation",
-      "visible": true
-    },
-    {
-      "page": "cv",
-      "label": "CV",
-      "visible": true
-    },
-    {
-      "page": "contact",
-      "label": "Contact",
-      "visible": true
-    }
+    { "page": "home", "label": "Accueil", "visible": true },
+    { "page": "about", "label": "À propos", "visible": true },
+    { "page": "experience", "label": "Expérience", "visible": true },
+    { "page": "formation", "label": "Formation", "visible": true },
+    { "page": "cv", "label": "CV", "visible": true },
+    { "page": "contact", "label": "Contact", "visible": true }
   ]
 }

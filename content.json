@@ -19,7 +19,7 @@
   },
   "about": {
     "pageTitle": "À propos | Emma Lakraa",
-    "greeting": "HALLO,",
+    "greeting": "Bonjour,",
     "intro": "Moi c'est",
     "text": "Durant mon temps libre, je fais beaucoup de **musique**, je joue de la **guitare**, du **ukulélé**, de la **batterie** et aussi du **cajon**.\n\nJe suis aussi passionnée par la **photographie**. Aujourd’hui, je suis en mesure de réaliser des **shooting photos** à des modèles. Je suis passionnée par l’art qu’il soit musical ou visuel.\n\nJe suis plutôt créative. C’est pour ça que le **design** me plaît. Ce que j’aime dans le design c’est de pouvoir **créer quelque chose de nouveau adapté à chacun·e.**"
   },
@@ -27,6 +27,13 @@
     "pageTitle": "Expérience | Emma Lakraa",
     "title": "Expérience professionelle",
     "items": [
+      {
+        "position": "Ingénieur Ergonome ",
+        "company": "Alstom",
+        "place": "Saint-Ouen-sur-Seine",
+        "start": "Déc. 2026",
+        "end": "À présent "
+      },
       {
         "position": "Ingénieur consultant",
         "company": "Human Design Group",
@@ -92,10 +99,36 @@
     ]
   },
   "skills": {
-    "knowHow": ["CCU", "Recueil de données", "Entretiens", "Évaluation experte", "observations", "Groupe de travail", "Tests utilisateurs/Guérillas", "Statistiques"],
-    "softSkills": ["Autonome", "Force de proposition", "Dynamique", "Rigoureuse"],
-    "it": ["ActoGraph", "Figma", "Axure", "Adobe XD", "Sketchup", "VSDC", "Photoshop", "Lightroom Classic"],
-    "languages": ["Anglais [B1; B2]", "Français : Langue Maternelle"]
+    "knowHow": [
+      "CCU",
+      "Recueil de données",
+      "Entretiens",
+      "Évaluation experte",
+      "observations",
+      "Groupe de travail",
+      "Tests utilisateurs/Guérillas",
+      "Statistiques"
+    ],
+    "softSkills": [
+      "Autonome",
+      "Force de proposition",
+      "Dynamique",
+      "Rigoureuse"
+    ],
+    "it": [
+      "ActoGraph",
+      "Figma",
+      "Axure",
+      "Adobe XD",
+      "Sketchup",
+      "VSDC",
+      "Photoshop",
+      "Lightroom Classic"
+    ],
+    "languages": [
+      "Anglais [B1; B2]",
+      "Français : Langue Maternelle"
+    ]
   },
   "interests": "**Musique** : guitare, batterie, ukulélé, cajon\n\n**Sports** : musculation et course\n\nPassionnée d’automobile et de photographie",
   "contact": {
@@ -113,15 +146,43 @@
     "pageTitle": "CV | Emma Lakraa",
     "about": "Diplômée d’un Master en Psychologie et Ergonomie, j'ai acquis une expérience significative dans la conception et l’évaluation de l’expérience utilisateur assurant l’adéquation entre les besoins utilisateurs et les solutions proposées.",
     "formations": [
-      { "date": "2021 à 2023", "title": "Master Psychologie du travail et Ergonomie", "detail": "Option Intervention et Conduite de projets en Ergonomie" },
-      { "date": "2018 à 2021", "title": "Licence Psychologie", "detail": "*Université de Lille*" },
-      { "date": "Août 2018", "title": "BAFA et Assistante sanitaire", "detail": "Obtention du PSC1 *(avec 5 ans d’animation)*" },
-      { "date": "Juil. 2018", "title": "Baccalauréat scientifique", "detail": "Mention TB" }
+      {
+        "date": "2021 à 2023",
+        "title": "Master Psychologie du travail et Ergonomie",
+        "detail": "Option Intervention et Conduite de projets en Ergonomie"
+      },
+      {
+        "date": "2018 à 2021",
+        "title": "Licence Psychologie",
+        "detail": "*Université de Lille*"
+      },
+      {
+        "date": "Août 2018",
+        "title": "BAFA et Assistante sanitaire",
+        "detail": "Obtention du PSC1 *(avec 5 ans d’animation)*"
+      },
+      {
+        "date": "Juil. 2018",
+        "title": "Baccalauréat scientifique",
+        "detail": "Mention TB"
+      }
     ],
     "experiences": [
-      { "date": "Nov. 2023 - …", "title": "Ingénieur FH | Human Design Group", "description": "Accompagnement à la prise en compte de l'ergonomie dans les phases de conception :\n\n- Interventions sur les futurs cockpits de véhicules Stellantis - analyse des concepts et des besoins\n- Activités commerciales (ISO 9001)\n- Conception & Recherche UX de systèmes complexes (Médecine nucléaire, BTP)\n- Interventions dans le secteur du rail" },
-      { "date": "Mars à sept. 2023", "title": "Stage ergonomie | UseConcept", "description": "Accompagnement dans la prise en charge de l’ergonomie dans les phases de conception et d’amélioration de produits des dispositifs médicaux et de l'informatique médicale : protocoles d'analyse de l'activité, grilles d'entretien et d'observation, tests utilisateurs, synthèses des résultats, Maquettage d'interface web" },
-      { "date": "Déc. à Avril 2022", "title": "Stage ergonomie | CIC-IT", "description": "Participation à un projet de recherche en ergonomie sur les systèmes d'aide à la décision médicale (SADM) *(réalisation de passations, focus group, entretiens, statistiques, benchmarking, ..)*" }
+      {
+        "date": "Nov. 2023 - …",
+        "title": "Ingénieur FH | Human Design Group",
+        "description": "Accompagnement à la prise en compte de l'ergonomie dans les phases de conception :\n\n- Interventions sur les futurs cockpits de véhicules Stellantis - analyse des concepts et des besoins\n- Activités commerciales (ISO 9001)\n- Conception & Recherche UX de systèmes complexes (Médecine nucléaire, BTP)\n- Interventions dans le secteur du rail"
+      },
+      {
+        "date": "Mars à sept. 2023",
+        "title": "Stage ergonomie | UseConcept",
+        "description": "Accompagnement dans la prise en charge de l’ergonomie dans les phases de conception et d’amélioration de produits des dispositifs médicaux et de l'informatique médicale : protocoles d'analyse de l'activité, grilles d'entretien et d'observation, tests utilisateurs, synthèses des résultats, Maquettage d'interface web"
+      },
+      {
+        "date": "Déc. à Avril 2022",
+        "title": "Stage ergonomie | CIC-IT",
+        "description": "Participation à un projet de recherche en ergonomie sur les systèmes d'aide à la décision médicale (SADM) *(réalisation de passations, focus group, entretiens, statistiques, benchmarking, ..)*"
+      }
     ]
   },
   "media": {
@@ -138,11 +199,35 @@
     "font": "Montserrat"
   },
   "menu": [
-    { "page": "home", "label": "Accueil", "visible": true },
-    { "page": "about", "label": "À propos", "visible": true },
-    { "page": "experience", "label": "Expérience", "visible": true },
-    { "page": "formation", "label": "Formation", "visible": true },
-    { "page": "cv", "label": "CV", "visible": true },
-    { "page": "contact", "label": "Contact", "visible": true }
+    {
+      "page": "home",
+      "label": "Accueil",
+      "visible": true
+    },
+    {
+      "page": "about",
+      "label": "À propos",
+      "visible": true
+    },
+    {
+      "page": "experience",
+      "label": "Expérience",
+      "visible": true
+    },
+    {
+      "page": "formation",
+      "label": "Formation",
+      "visible": true
+    },
+    {
+      "page": "cv",
+      "label": "CV",
+      "visible": true
+    },
+    {
+      "page": "contact",
+      "label": "Contact",
+      "visible": true
+    }
   ]
 }

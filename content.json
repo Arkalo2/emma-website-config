@@ -1,7 +1,6 @@
 {
-  "version": 1,
   "identity": {
-    "displayName": "Camille Exemple",
+    "displayName": "Camille TESTU",
     "firstName": "Camille",
     "lastName": "EXEMPLE",
     "subtitle": "Designer d'expérience utilisateur",
@@ -163,10 +162,10 @@
     ]
   },
   "media": {
-    "homeImage": "medias/home.png",
-    "aboutImage": "medias/about.jpg",
-    "photo": "medias/about.jpg",
-    "cv": "medias/cv-demo.pdf"
+    "homeImage": "/medias/home.png",
+    "aboutImage": "/medias/about.jpg",
+    "photo": "/medias/about.jpg",
+    "cv": "/medias/cv-demo.pdf"
   },
   "appearance": {
     "primaryColor": "#4e5fff",
